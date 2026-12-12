@@ -52,7 +52,7 @@ export function Hero() {
               </svg>
             </a>
             <a
-              href="https://wa.me/5516981357031?text=Ol%C3%A1!%20Quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20da%20Orquestra%20Live."
+              href="https://wa.me/5516996025988?text=Ol%C3%A1!%20Quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20da%20Orquestra%20Live."
               target="_blank"
               rel="noopener noreferrer"
               className="btn-outline px-8 py-3.5 text-base rounded-lg"
